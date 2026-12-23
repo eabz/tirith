@@ -15,6 +15,8 @@
   </p>
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eabz-tirith-ca716e1f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eabz-tirith-ca716e1f)
+
 Run five or ten coding agents on one repository and they edit the same
 files, rename things others depend on, and build both sides of an interface
 to different shapes. Tirith is a small daemon they all talk to: an agent
